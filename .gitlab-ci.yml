@@ -1,0 +1,16 @@
+stages:
+  - build
+  - deploy
+
+build:
+  stage: build
+  image: docker
+  script:
+    - docker build -t nexus.its.bsuir.by/docker-hosted/$CI_PROJECT_NAME .
+
+deploy:
+  stage: deploy
+  image: docker
+  script:
+    - docker login nexus.its.bsuir.by -u $NEXUS_LOGIN -p $NEXUS_PASSWORD
+    - docker push nexus.its.bsuir.by/docker-hosted/$CI_PROJECT_NAME
