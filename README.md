@@ -6,12 +6,12 @@
 
 ### Инструкция по настройке
 
-1. **Добавление сервиса updater**  
+1. **Добавление сервиса itswatchtower**  
    В файл `docker-compose.yml` добавьте сервис:
 
    ```yaml
    updater:
-     image: nexus.its.bsuir.by/docker-hosted/updater
+     image: nexus.its.bsuir.by/docker-hosted/itswatchtower
      environment:
        - COMPOSE_PROJECT_NAME=infrastructure-stage
      restart: always
