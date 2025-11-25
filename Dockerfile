@@ -1,4 +1,4 @@
-FROM nexus.its.bsuir.by/python-docker
+FROM nexus.its.bsuir.by/docker-hosted/python-docker
 
 COPY updater.py .
 
