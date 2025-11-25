@@ -1,4 +1,4 @@
-FROM python:3.9-slim
+FROM ubuntu/python:3.12-24.04_stable
 
 COPY pip.conf /etc/
 
