@@ -9,7 +9,7 @@ docker = DockerClient(compose_files=[file_path])
 current_container_id = os.getenv("HOSTNAME")
 current_container = docker.container.inspect(current_container_id)
 current_service_name = current_container.config.labels.get("com.docker.compose.service")
-seconds_sleep = 30
+seconds_sleep = os.getenv("PULL_INTERVAL", 30)
 logger = logging.getLogger(__name__)
 
 if __name__ == "__main__":
