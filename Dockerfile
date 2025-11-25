@@ -1,5 +1,7 @@
 FROM python:3.9-slim
 
+COPY pip.conf /etc/
+
 RUN pip install python-on-whales
 
 RUN apt update && \
